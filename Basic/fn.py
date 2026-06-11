@@ -10,8 +10,11 @@ def isGreater(a,b):
 def isLesser(a,b):
     pass # edit after some time so use
 
+def average(a,b):
+    print("The average is:", (a+b)/2)
 
 a = 9
 b = 8
 isGreater(a,b)
 Gmean(a,b)
+average(a,b)
